@@ -1,0 +1,13 @@
+# Use this override ONLY on a Linux/Windows host with NVIDIA Container Toolkit.
+# Do not use this file on your Apple M1 Mac.
+services:
+  franchiseops:
+    environment:
+      AI_MODE: ${AI_MODE:-auto}
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
