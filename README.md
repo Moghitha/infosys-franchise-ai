@@ -649,7 +649,6 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
   <tr><td><img src="screenshots/13-audit-agent.png" alt="Audit page" width="420"></td><td><strong>13 — Audit / Agent 6</strong><br>Shows inspection scores, compliance findings and corrective-action status.</td></tr>
   <tr><td><img src="screenshots/14-digital-twin.png" alt="Digital Twin page" width="420"></td><td><strong>14 — Digital Twin</strong><br>Shows the scenario-lab entry point and its available what-if simulations.</td></tr>
   <tr><td><img src="screenshots/15-reports.png" alt="Reports page" width="420"></td><td><strong>15 — Reports</strong><br>Shows report generation and available operational summaries.</td></tr>
-  <tr><td><img src="screenshots/16-notifications.png" alt="Notifications page" width="420"></td><td><strong>16 — Notifications</strong><br>Shows in-app notification and alert history.</td></tr>
   <tr><td><img src="screenshots/18-data-feed-center.png" alt="Data Feed Center" width="420"></td><td><strong>18 — Data Feed Center</strong><br>Shows the configured ingestion options and feed status. Do not include active API keys.</td></tr>
   <tr><td><img src="screenshots/19-admin-menu.png" alt="Admin page" width="420"></td><td><strong>19 — Admin</strong><br>Shows the administrator area and its runtime, access, knowledge and governance tabs.</td></tr>
 </table>
@@ -659,14 +658,6 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
 Capture at least one completed run/result for **each of the eight agents**. Capture the six simulator tabs separately; Digest and Anomaly do not have dedicated simulator tabs in the current build (see [Digital Twin and simulators](#6-digital-twin-and-simulators)).
 
 <table>
-  <tr><td width="48%"><img src="screenshots/20-outlet-agent-run.png" alt="Outlet agent run" width="420"></td><td><strong>20 — Outlet agent run</strong><br>Shows a successful outlet-agent execution and the resulting tier/health findings.</td></tr>
-  <tr><td><img src="screenshots/21-inventory-agent-run.png" alt="Inventory agent run" width="420"></td><td><strong>21 — Inventory agent run</strong><br>Shows stock-cover/demand analysis and any replenishment recommendation produced.</td></tr>
-  <tr><td><img src="screenshots/22-staff-agent-run.png" alt="Staff agent run" width="420"></td><td><strong>22 — Staff agent run</strong><br>Shows workforce risk, attendance or overtime findings.</td></tr>
-  <tr><td><img src="screenshots/23-marketing-agent-run.png" alt="Marketing agent run" width="420"></td><td><strong>23 — Marketing agent run</strong><br>Shows campaign/segment analysis and recommendations.</td></tr>
-  <tr><td><img src="screenshots/24-audit-agent-run.png" alt="Audit agent run" width="420"></td><td><strong>24 — Audit agent run</strong><br>Shows inspection classification and corrective-action findings.</td></tr>
-  <tr><td><img src="screenshots/25-feedback-agent-run.png" alt="Feedback agent run" width="420"></td><td><strong>25 — Feedback agent run</strong><br>Shows sentiment and customer-issue analysis.</td></tr>
-  <tr><td><img src="screenshots/26-anomaly-agent-run.png" alt="Anomaly agent run" width="420"></td><td><strong>26 — Anomaly agent run</strong><br>Shows the anomaly findings and the operational signals that were flagged.</td></tr>
-  <tr><td><img src="screenshots/27-digest-agent-run.png" alt="Digest agent run" width="420"></td><td><strong>27 — Digest agent run</strong><br>Shows the generated management/weekly digest or corresponding digest event.</td></tr>
   <tr><td><img src="screenshots/28-inventory-simulator.png" alt="Inventory simulator" width="420"></td><td><strong>28 — Inventory simulator</strong><br>Shows demand/lead-time scenario inputs and simulated fill-rate, lost-sales or reorder outputs.</td></tr>
   <tr><td><img src="screenshots/29-workforce-simulator.png" alt="Workforce simulator" width="420"></td><td><strong>29 — Workforce simulator</strong><br>Shows absence/overtime/temp-cover scenario and workforce impact outputs.</td></tr>
   <tr><td><img src="screenshots/30-outlet-pnl-simulator.png" alt="Outlet P and L simulator" width="420"></td><td><strong>30 — Outlet P&amp;L simulator</strong><br>Shows demand, price and cost assumptions and simulated outlet profit/margin outcomes.</td></tr>
