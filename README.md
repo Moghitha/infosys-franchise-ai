@@ -2,7 +2,6 @@
 
 **Infosys Springboard Internship 7.0 · Batch 4**  
 **Project:** FranchiseOps AI — an intelligent, multi-agent franchise operations platform  
-
 ---
 
 ## Contents
