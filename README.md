@@ -635,8 +635,6 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
   <tr><td width="48%"><img src="screenshots/01-login.png" alt="Login screen" width="420"></td><td><strong>01 — Login</strong><br>Shows the sign-in page and the entry point for authenticated, role-based access. Use a demo account and conceal passwords.</td></tr>
   <tr><td><img src="screenshots/02-register.png" alt="Registration screen" width="420"></td><td><strong>02 — Registration</strong><br>Shows self-registration and the restricted default role behaviour. Do not expose real personal details.</td></tr>
   <tr><td><img src="screenshots/03-profile.png" alt="User profile screen" width="420"></td><td><strong>03 — User profile</strong><br>Shows the signed-in user's profile and permitted account details.</td></tr>
-  <tr><td><img src="screenshots/04-forbidden-403.png" alt="Forbidden 403 action" width="420"></td><td><strong>04 — Forbidden action (HTTP 403)</strong><br>Shows a lower-privileged role attempting a protected operation and being denied by the backend.</td></tr>
-</table>
 
 ### 15.2 Home dashboard and every main menu page
 
