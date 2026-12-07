@@ -646,12 +646,11 @@ Save every final screenshot under the repository-root `screenshots/` directory. 
   <tr><td><img src="screenshots/09-outlets-agent.png" alt="Outlets page" width="420"></td><td><strong>09 — Outlets / Agent 2</strong><br>Shows outlet performance tiers, health metrics and outlet drill-down.</td></tr>
   <tr><td><img src="screenshots/10-inventory-agent.png" alt="Inventory page" width="420"></td><td><strong>10 — Inventory / Agent 3</strong><br>Shows stock levels, cover, replenishment risk and reorder signals.</td></tr>
   <tr><td><img src="screenshots/11-marketing-agent.png" alt="Marketing page" width="420"></td><td><strong>11 — Marketing / Agent 4</strong><br>Shows campaign performance, ROI and customer-segment views.</td></tr>
-  <tr><td><img src="screenshots/12-feedback-agent.png" alt="Feedback page" width="420"></td><td><strong>12 — Sentiment / Feedback / Agent 5</strong><br>Shows ratings, sentiment and recurring customer-complaint themes.</td></tr>
+  <tr><td><img src="screenshots/12-sentiment-agent.png" alt="Feedback page" width="420"></td><td><strong>12 — Sentiment / Feedback / Agent 5</strong><br>Shows ratings, sentiment and recurring customer-complaint themes.</td></tr>
   <tr><td><img src="screenshots/13-audit-agent.png" alt="Audit page" width="420"></td><td><strong>13 — Audit / Agent 6</strong><br>Shows inspection scores, compliance findings and corrective-action status.</td></tr>
   <tr><td><img src="screenshots/14-digital-twin.png" alt="Digital Twin page" width="420"></td><td><strong>14 — Digital Twin</strong><br>Shows the scenario-lab entry point and its available what-if simulations.</td></tr>
   <tr><td><img src="screenshots/15-reports.png" alt="Reports page" width="420"></td><td><strong>15 — Reports</strong><br>Shows report generation and available operational summaries.</td></tr>
   <tr><td><img src="screenshots/16-notifications.png" alt="Notifications page" width="420"></td><td><strong>16 — Notifications</strong><br>Shows in-app notification and alert history.</td></tr>
-  <tr><td><img src="screenshots/17-live-map.png" alt="Live outlet map" width="420"></td><td><strong>17 — Live map</strong><br>Shows outlet locations, health indicators and map-based operational context.</td></tr>
   <tr><td><img src="screenshots/18-data-feed-center.png" alt="Data Feed Center" width="420"></td><td><strong>18 — Data Feed Center</strong><br>Shows the configured ingestion options and feed status. Do not include active API keys.</td></tr>
   <tr><td><img src="screenshots/19-admin-menu.png" alt="Admin page" width="420"></td><td><strong>19 — Admin</strong><br>Shows the administrator area and its runtime, access, knowledge and governance tabs.</td></tr>
 </table>
