@@ -666,15 +666,7 @@ Capture at least one completed run/result for **each of the eight agents**. Capt
   <tr><td><img src="screenshots/33-audit-simulator.png" alt="Audit readiness simulator" width="420"></td><td><strong>33 — Audit readiness simulator</strong><br>Shows inspection-risk assumptions, expected fines and remediation estimates.</td></tr>
 </table>
 
-### 15.4 Actions, approvals and audit trail
-
-<table>
-  <tr><td width="48%"><img src="screenshots/34-agent-actions.png" alt="Agent actions" width="420"></td><td><strong>34 — Agent actions</strong><br>Shows the action/ticket queue generated from agent findings, including severity and status.</td></tr>
-  <tr><td><img src="screenshots/35-approval-workflow.png" alt="Approval workflow" width="420"></td><td><strong>35 — Approval workflow</strong><br>Shows the approver, decision, policy gate and resulting action status.</td></tr>
-  <tr><td><img src="screenshots/36-audit-log.png" alt="Audit log" width="420"></td><td><strong>36 — Audit log</strong><br>Shows auditable user/action events, actors, targets and timestamps.</td></tr>
-</table>
-
-### 15.5 Admin, Copilot and knowledge-base evidence
+### 15.4 Admin, Copilot and knowledge-base evidence
 
 <table>
   <tr><td width="48%"><img src="screenshots/37-admin-dashboard.png" alt="Admin dashboard" width="420"></td><td><strong>37 — Admin dashboard</strong><br>Shows the administrator's operational and system-management area.</td></tr>
@@ -682,26 +674,12 @@ Capture at least one completed run/result for **each of the eight agents**. Capt
   <tr><td><img src="screenshots/39-users-access-roles.png" alt="Users and access" width="420"></td><td><strong>39 — Users &amp; access / roles</strong><br>Shows the table-first account-management view and role assignments. Conceal private email addresses where needed.</td></tr>
   <tr><td><img src="screenshots/40-teach-copilot-200-of-200.png" alt="Teach Copilot 200 of 200" width="420"></td><td><strong>40 — Teach Copilot (200 / 200)</strong><br>Shows the live database's teaching counter after importing and validating at least 200 valid entries.</td></tr>
   <tr><td><img src="screenshots/41-copilot-insights.png" alt="Copilot insights" width="420"></td><td><strong>41 — Copilot Insights</strong><br>Shows logged questions, exact SQL-route share, route distribution, unanswered backlog and feedback. State the denominator when reporting a percentage.</td></tr>
-  <tr><td><img src="screenshots/42-copilot-sql-chart.png" alt="Copilot SQL answer with chart" width="420"></td><td><strong>42 — Copilot SQL answer with chart</strong><br>Shows a numeric answer grounded in live database data, its result and an automatically generated chart.</td></tr>
-  <tr><td><img src="screenshots/43-copilot-rag-citations.png" alt="Copilot answer with cited sources" width="420"></td><td><strong>43 — Copilot answer with sources</strong><br>Shows a document-grounded answer and expanded citations whose source passages support the claims.</td></tr>
-  <tr><td><img src="screenshots/44-copilot-taught-answer.png" alt="Copilot taught answer" width="420"></td><td><strong>44 — Copilot taught answer</strong><br>Shows a question being answered through the saved taught-answer store.</td></tr>
-  <tr><td><img src="screenshots/45-copilot-unknown-answer.png" alt="Copilot I do not know" width="420"></td><td><strong>45 — Copilot does not know</strong><br>Shows the system declining to invent an answer when the available data and documents do not support one.</td></tr>
-  <tr><td><img src="screenshots/46-copilot-translated-question.png" alt="Translated Copilot question" width="420"></td><td><strong>46 — Translated question</strong><br>Shows a non-English query being detected/translated and processed, with the final response language visible.</td></tr>
-  <tr><td><img src="screenshots/47-knowledge-base-documents.png" alt="Knowledge base documents" width="420"></td><td><strong>47 — Knowledge Base documents</strong><br>Shows available knowledge documents, their source metadata and document-level organisation.</td></tr>
-  <tr><td><img src="screenshots/48-knowledge-base-chunks.png" alt="Knowledge base chunks" width="420"></td><td><strong>48 — Knowledge Base chunks</strong><br>Shows indexed passages/chunks and source attribution. Include the actual count visible in the running database.</td></tr>
-</table>
 
-### 15.6 Docker deployment and evaluation artefacts
+### 15.5 Docker deployment and evaluation artefacts
 
 <table>
   <tr><td width="48%"><img src="screenshots/49-docker-compose-ps.png" alt="Docker compose ps" width="420"></td><td><strong>49 — Docker Compose services</strong><br>Shows `docker compose ps` and the application service running/healthy.</td></tr>
-  <tr><td><img src="screenshots/50-docker-images.png" alt="Docker images" width="420"></td><td><strong>50 — Docker images</strong><br>Shows the built FranchiseOps AI image and its tag/size.</td></tr>
-  <tr><td><img src="screenshots/51-system-check-full.png" alt="System check FULL profile" width="420"></td><td><strong>51 — FULL hardware profile</strong><br>Capture only on a machine that meets the FULL model-ladder requirements; otherwise mark it not tested.</td></tr>
-  <tr><td><img src="screenshots/52-system-check-lite.png" alt="System check LITE profile" width="420"></td><td><strong>52 — LITE hardware profile</strong><br>Shows the GPU/VRAM and selected smaller Qwen model. The RTX 4050 6 GB setup uses this profile.</td></tr>
   <tr><td><img src="screenshots/53-system-check-off.png" alt="System check OFF profile" width="420"></td><td><strong>53 — OFF / CPU-only profile</strong><br>Shows CUDA unavailable and accurately reports that the LLM path is unavailable in this mode.</td></tr>
-  <tr><td><img src="screenshots/54-docker-stats.png" alt="Docker stats" width="420"></td><td><strong>54 — Docker stats</strong><br>Shows container CPU, memory, network and block I/O usage during a representative run.</td></tr>
-  <tr><td><img src="screenshots/55-github-repository.png" alt="GitHub repository" width="420"></td><td><strong>55 — GitHub repository</strong><br>Shows the public repository with the milestone folders, root README, licence and final screenshots.</td></tr>
-  <tr><td><img src="screenshots/56-final-slides.png" alt="Final presentation slides" width="420"></td><td><strong>56 — Final slides</strong><br>Shows the final evaluation presentation title/overview slide. Also commit the complete PPTX and exported PDF under `presentation/`.</td></tr>
 </table>
 
 ---
