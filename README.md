@@ -671,7 +671,7 @@ Capture at least one completed run/result for **each of the eight agents**. Capt
 <table>
   <tr><td width="48%"><img src="screenshots/37-admin-dashboard.png" alt="Admin dashboard" width="420"></td><td><strong>37 — Admin dashboard</strong><br>Shows the administrator's operational and system-management area.</td></tr>
   <tr><td><img src="screenshots/38-system-check.png" alt="System check" width="420"></td><td><strong>38 — System check</strong><br>Shows the runtime, database, model and service diagnostics from the running deployment.</td></tr>
-  <tr><td><img src="screenshots/39-users-access-roles.png" alt="Users and access" width="420"></td><td><strong>39 — Users &amp; access / roles</strong><br>Shows the table-first account-management view and role assignments. Conceal private email addresses where needed.</td></tr>
+  <tr><td><img src="screenshots/39-user-access-roles.png" alt="Users and access" width="420"></td><td><strong>39 — Users &amp; access / roles</strong><br>Shows the table-first account-management view and role assignments. Conceal private email addresses where needed.</td></tr>
   <tr><td><img src="screenshots/40-teach-copilot-200-of-200.png" alt="Teach Copilot 200 of 200" width="420"></td><td><strong>40 — Teach Copilot (200 / 200)</strong><br>Shows the live database's teaching counter after importing and validating at least 200 valid entries.</td></tr>
   <tr><td><img src="screenshots/41-copilot-insights.png" alt="Copilot insights" width="420"></td><td><strong>41 — Copilot Insights</strong><br>Shows logged questions, exact SQL-route share, route distribution, unanswered backlog and feedback. State the denominator when reporting a percentage.</td></tr>
 
